@@ -1,46 +1,291 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Semih</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .profile-photo {
-            aspect-ratio: 1 / 1;
-            object-fit: cover;
-            object-position: center;
-        }
-    </style>
-</head>
-<body class="bg-black text-white font-sans antialiased"> <div class="flex items-center justify-center min-h-screen p-4"> <div class="w-full max-w-md p-10 bg-neutral-950 rounded-2xl shadow-2xl border border-neutral-800"> <div class="flex flex-col items-center space-y-8">
-                
-                <div class="relative w-56 h-56 overflow-hidden rounded-full border-4 border-white shadow-xl">
-                    <img src="https://avatars.githubusercontent.com/u/237609292?v=4" alt="Profil Fotoğrafı" class="profile-photo w-full h-full grayscale hover:grayscale-0 transition-all duration-300">
-                </div>
-
-                <div class="text-center">
-                    <h1 class="text-4xl font-bold tracking-tighter text-white">Semih</h1>
-                    <p class="text-xl text-neutral-300 mt-1">@basaransemih</p>
-                    <p class="text-sm mt-4 px-5 py-2 inline-block bg-neutral-800 text-neutral-100 rounded-full font-medium">Web Geliştirici | Öğrenci</p>
-                </div>
-
-                <p class="text-neutral-400 text-center leading-relaxed text-base">
-                   İnternette yer almayı seviyorum interneti de AI ve kendi bilgi birikimlerim ile birlikte ufak geliştirmeler yapmak için kullanıyorum.
-                    Yazılımcı değil,meraklı bir öğrenciyim.
-                </p>
-
-                <div class="flex space-x-7 text-neutral-400">
-                    <a href="https://github.com/basaransemih" class="hover:text-white transition transform hover:scale-110" target="_blank">
-                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                    </a>
-                </div>
-
-                <a href="https://github.com/basaransemih" class="px-10 py-4 bg-white text-black font-bold rounded-xl hover:bg-neutral-200 transition-colors w-full text-center text-lg shadow-md" target="_blank">
-                    GitHub Profilimi Gör
-                </a>
-            </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Semih Başaran — Projelerim ve BinaryX</title>
+    <meta
+      name="description"
+      content="Semih Başaran’ın web ve Android projeleri, Blogger temaları ve BinaryX ekibiyle Code Night v2.0 deneyimi."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';
+      } catch {}
+    </script>
+    <script src="site.js" defer></script>
+  </head>
+  <body id="baslangic">
+    <header class="wrap">
+      <a href="#baslangic" class="logo"
+        ><svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="star">
+          <path
+            fill="none"
+            stroke="#ff5b27"
+            stroke-width="12"
+            d="M40 0v80M0 40h80M12 12l56 56M68 12 12 68"
+          /></svg
+        >semih<span>.</span></a
+      >
+      <nav>
+        <a href="#binaryx">Code Night</a><a href="#projeler">Projeler</a
+        ><button id="theme" aria-label="Koyu tema">
+          <svg aria-hidden="true" class="ico moon" viewBox="0 0 24 24">
+            <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" /></svg
+          ><svg aria-hidden="true" class="ico sun" viewBox="0 0 24 24">
+            <path
+              d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0"
+            />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div class="bio">
+          <div class="label"><b></b> Öğrenci &amp; web geliştirici</div>
+          <h1>Semih<br />Başaran<span>.</span></h1>
+          <p>
+            Meraklı bir lise öğrencisiyim. Kimya sorularımı paylaşmaktan parolalarımı saklamaya kadar günlük
+            ihtiyaçlarım için web ve Android uygulamaları geliştiriyorum. Yapay zekâ da bu süreçte öğrenmeme
+            yardımcı oluyor.
+          </p>
+          <div class="links">
+            <a class="solid" href="https://github.com/basaransemih"
+              ><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24">
+                <path
+                  d="M9 22v-4c-4 1-4-2-6-2m12 6v-4c0-1-.3-1.7-1-2 4-.5 7-2 7-7 0-1.5-.5-2.7-1.5-3.7C20 4 20 3 19.5 2c-1.5 0-3 1-4 1.5a14 14 0 0 0-7 0C7.5 3 6 2 4.5 2 4 3 4 4 4.5 5.3 3.5 6.3 3 7.5 3 9c0 5 3 6.5 7 7-.7.3-1 1-1 2"
+                />
+              </svg>
+              GitHub profilim
+              <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24">
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a href="#projeler"
+              >Projelerim
+              <svg aria-hidden="true" class="ico down" viewBox="0 0 24 24">
+                <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+            ></a>
+          </div>
         </div>
-    </div>
-</body>
+        <div class="portrait">
+          <figure>
+            <img
+              width="400"
+              height="400"
+              src="assets/avatar.png"
+              alt="Semih’in sahilde denize baktığı GitHub profil fotoğrafı"
+            />
+            <figcaption>@basaransemih <span>✳</span></figcaption>
+          </figure>
+          <svg
+            class="rays"
+            viewBox="0 0 90 85"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="6"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M8 36Q7 23 13 6M27 48Q39 24 58 13M44 68Q59 58 83 60" />
+          </svg>
+        </div>
+      </section>
+      <section id="binaryx" class="feature">
+        <div class="gallery">
+          <button class="picture" aria-label="Etkinlik fotoğrafını büyüt">
+            <img src="assets/binaryx.jpg" alt="BinaryX ekibinin yarışma masasına yapılan ziyaret" /><span
+              ><svg aria-hidden="true" class="ico zoom" viewBox="0 0 24 24">
+                <path d="M4 10V4h6m4 0h6v6m0 4v6h-6M4 14v6h6" /></svg
+            ></span>
+          </button>
+          <div class="controls">
+            <button class="prev" aria-label="Önceki fotoğraf">
+              <svg aria-hidden="true" class="ico left" viewBox="0 0 24 24">
+                <path d="M20 12H4m7-7-7 7 7 7" />
+              </svg></button
+            ><span class="counter" aria-live="polite">01 / 04</span
+            ><button class="next" aria-label="Sonraki fotoğraf">
+              <svg aria-hidden="true" class="ico right" viewBox="0 0 24 24">
+                <path d="M4 12h16m-7-7 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="story">
+          <div class="prize">
+            <svg aria-hidden="true" class="ico trophy" viewBox="0 0 24 24">
+              <path d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-5 0h10" />
+            </svg>
+            Bitlis il birinciliği · Lise
+          </div>
+          <h2>Code Night <em>v2.0</em></h2>
+          <div class="meta">17–18 Aralık 2026 &nbsp; / &nbsp; <span>Bitlis Eren Üniversitesi</span></div>
+          <p>
+            <strong>BinaryX</strong> ekibimle gece boyunca şu soruya yanıt aradık. Kar yüzünden yollar
+            kapandığında bir köyden hastaneye hangi yoldan ulaşılabilir?
+          </p>
+          <p>
+            Geliştirdiğimiz <strong>Kış Kalkanı</strong>, Bitlis’in köy yollarını haritada gösteriyor ve en
+            yakın hastaneye giden açık rotayı buluyor. Bu projeyle lise kategorisinde il birincisi olduk.
+          </p>
+          <div class="links">
+            <a href="https://github.com/basaransemih/BinaryX"
+              >Kış Kalkanı
+              <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24">
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a
+              class="source"
+              href="https://www.beu.edu.tr/Haberler/universitemizde-code-night-v2-0-ile-gencler-teknolojiyle-bulustu"
+              >BEÜ haberi ve fotoğraflar
+              <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24">
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="projeler">
+        <div class="section-title">
+          <h2>Projelerim<span>.</span></h2>
+          <a href="https://github.com/basaransemih?tab=repositories"
+            >Tüm depolar
+            <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+        <article>
+          <div class="symbol">
+            <svg aria-hidden="true" class="ico lock" viewBox="0 0 24 24">
+              <path d="M5 10h14v11H5ZM8 10V7a4 4 0 0 1 8 0v3m-4 4v3" />
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Posecret</h3>
+            <p>Parolalarımı, gizli notlarımı ve doğrulama kodlarımı tek bir şifreli kasada tutuyorum.</p>
+          </div>
+          <small>Web + Android</small>
+          <div class="links">
+            <a href="https://posecret.vercel.app/"
+              >Uygulamayı aç
+              <svg aria-hidden="true" class="ico out" viewBox="0 0 24 24">
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a
+              class="repo"
+              href="https://github.com/basaransemih/posecret"
+              aria-label="Posecret GitHub deposu"
+              ><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24">
+                <path
+                  d="M9 22v-4c-4 1-4-2-6-2m12 6v-4c0-1-.3-1.7-1-2 4-.5 7-2 7-7 0-1.5-.5-2.7-1.5-3.7C20 4 20 3 19.5 2c-1.5 0-3 1-4 1.5a14 14 0 0 0-7 0C7.5 3 6 2 4.5 2 4 3 4 4 4.5 5.3 3.5 6.3 3 7.5 3 9c0 5 3 6.5 7 7-.7.3-1 1-1 2"
+                /></svg
+            ></a>
+          </div>
+        </article>
+        <article>
+          <div class="symbol">
+            <svg aria-hidden="true" class="ico chem" viewBox="0 0 24 24">
+              <path d="M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8" />
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Victor Kimya</h3>
+            <p>
+              Öğrenciler kimya sorularının fotoğrafını paylaşıyor, öğretmenler ve diğer öğrenciler çözümü
+              çizerek anlatıyor.
+            </p>
+          </div>
+          <small>Web + Android</small>
+          <div class="links">
+            <a
+              class="repo"
+              href="https://github.com/basaransemih/Victor-Kimya"
+              aria-label="Victor Kimya GitHub deposu"
+              ><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24">
+                <path
+                  d="M9 22v-4c-4 1-4-2-6-2m12 6v-4c0-1-.3-1.7-1-2 4-.5 7-2 7-7 0-1.5-.5-2.7-1.5-3.7C20 4 20 3 19.5 2c-1.5 0-3 1-4 1.5a14 14 0 0 0-7 0C7.5 3 6 2 4.5 2 4 3 4 4 4.5 5.3 3.5 6.3 3 7.5 3 9c0 5 3 6.5 7 7-.7.3-1 1-1 2"
+                /></svg
+            ></a>
+          </div>
+        </article>
+        <article>
+          <div class="symbol">
+            <svg aria-hidden="true" class="ico blog" viewBox="0 0 24 24">
+              <path d="M3 4h18v16H3ZM3 9h18M9 9v11" />
+            </svg>
+          </div>
+          <div class="info">
+            <h3>PaperMod</h3>
+            <p>Blogger için PaperMod uyarlamam.</p>
+          </div>
+          <small>Blog teması</small>
+          <div class="links">
+            <a
+              class="repo"
+              href="https://github.com/basaransemih/blogger-papermod-theme"
+              aria-label="PaperMod GitHub deposu"
+              ><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24">
+                <path
+                  d="M9 22v-4c-4 1-4-2-6-2m12 6v-4c0-1-.3-1.7-1-2 4-.5 7-2 7-7 0-1.5-.5-2.7-1.5-3.7C20 4 20 3 19.5 2c-1.5 0-3 1-4 1.5a14 14 0 0 0-7 0C7.5 3 6 2 4.5 2 4 3 4 4 4.5 5.3 3.5 6.3 3 7.5 3 9c0 5 3 6.5 7 7-.7.3-1 1-1 2"
+                /></svg
+            ></a>
+          </div>
+        </article>
+        <article>
+          <div class="symbol">
+            <svg aria-hidden="true" class="ico write" viewBox="0 0 24 24">
+              <path d="M5 3h14v18H5ZM9 8h6M9 12h6M9 16h3" />
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Mataroa</h3>
+            <p>Yazıyı ön plana çıkaran sade bir Blogger teması.</p>
+          </div>
+          <small>Blog teması</small>
+          <div class="links">
+            <a
+              class="repo"
+              href="https://github.com/basaransemih/blogger-mataroa-theme"
+              aria-label="Mataroa GitHub deposu"
+              ><svg aria-hidden="true" class="ico github" viewBox="0 0 24 24">
+                <path
+                  d="M9 22v-4c-4 1-4-2-6-2m12 6v-4c0-1-.3-1.7-1-2 4-.5 7-2 7-7 0-1.5-.5-2.7-1.5-3.7C20 4 20 3 19.5 2c-1.5 0-3 1-4 1.5a14 14 0 0 0-7 0C7.5 3 6 2 4.5 2 4 3 4 4 4.5 5.3 3.5 6.3 3 7.5 3 9c0 5 3 6.5 7 7-.7.3-1 1-1 2"
+                /></svg
+            ></a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="https://github.com/basaransemih"
+        ><svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="star">
+          <path fill="none" stroke="#ff5b27" stroke-width="12" d="M40 0v80M0 40h80M12 12l56 56M68 12 12 68" />
+        </svg>
+        Semih Başaran</a
+      ><a href="#baslangic"
+        >Başa dön
+        <svg aria-hidden="true" class="ico down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7" /></svg
+      ></a>
+    </footer>
+    <dialog aria-label="Code Night v2.0 fotoğrafları">
+      <button class="close" aria-label="Kapat">
+        <svg aria-hidden="true" class="ico close" viewBox="0 0 24 24">
+          <path d="M5 5l14 14M5 19 19 5" />
+        </svg></button
+      ><img alt="" />
+      <div class="foot">
+        <p></p>
+        <div class="controls">
+          <button class="prev" aria-label="Önceki fotoğraf">
+            <svg aria-hidden="true" class="ico left" viewBox="0 0 24 24">
+              <path d="M20 12H4m7-7-7 7 7 7" />
+            </svg></button
+          ><span class="counter" aria-live="polite"></span
+          ><button class="next" aria-label="Sonraki fotoğraf">
+            <svg aria-hidden="true" class="ico right" viewBox="0 0 24 24">
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </body>
 </html>
